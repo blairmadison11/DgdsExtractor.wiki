@@ -1,0 +1,1 @@
+DGDS Extractor is a simple utility to extract uncompressed game assets from games designed with the Dynamix Game Development System.
